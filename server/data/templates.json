@@ -1,0 +1,37 @@
+[
+  {
+    "id": "tmpl_viral_fever",
+    "title": "Viral Fever — Home Care",
+    "english": "You have a viral fever. Please rest at home, drink plenty of fluids (water, buttermilk, soup), and take paracetamol as prescribed. If the fever does not come down in 3 days, or if you get a rash, severe headache, or difficulty breathing, come back immediately.",
+    "tamil": "உங்களுக்கு வைரஸ் காய்ச்சல் இருக்கிறது. வீட்டில் ஓய்வு எடுங்கள், நிறைய தண்ணீர், மோர், சூப் குடியுங்கள், மருத்துவர் சொன்னபடி பாரசிட்டமால் எடுத்துக்கொள்ளுங்கள். 3 நாட்களில் காய்ச்சல் குறையாவிட்டால், அல்லது தடிப்பு, கடுமையான தலைவலி, அல்லது மூச்சுத்திணறல் வந்தால், உடனே திரும்பி வாருங்கள்.",
+    "reviewed": false
+  },
+  {
+    "id": "tmpl_cough_care",
+    "title": "Cough — Home Care",
+    "english": "You have a cough that should improve with rest. Drink warm water and avoid cold drinks. Take the cough syrup as prescribed. If the cough lasts more than 2 weeks, or if you cough up blood or have trouble breathing, come back immediately.",
+    "tamil": "உங்கள் இருமல் ஓய்வு எடுத்தால் குணமாகும். வெந்நீர் குடியுங்கள், குளிர்ந்த பானங்களைத் தவிருங்கள். மருத்துவர் சொன்னபடி இருமல் மருந்தை எடுத்துக்கொள்ளுங்கள். 2 வாரங்களுக்கு மேல் இருமல் நீடித்தால், அல்லது இருமலில் ரத்தம் வந்தால் அல்லது மூச்சுத்திணறல் இருந்தால், உடனே திரும்பி வாருங்கள்.",
+    "reviewed": false
+  },
+  {
+    "id": "tmpl_hydration",
+    "title": "Hydration Advice",
+    "english": "It is important to stay hydrated. Drink at least 8 glasses of water a day. You can also have ORS (oral rehydration salts), buttermilk, tender coconut water, or clear soup. Avoid tea and coffee. If you feel very weak, dizzy, or cannot keep fluids down, come back immediately.",
+    "tamil": "நீர்ச்சத்து குறையாமல் பார்த்துக்கொள்ளுங்கள். ஒரு நாளைக்கு குறைந்தது 8 டம்ளர் தண்ணீர் குடியுங்கள். ORS, மோர், இளநீர், அல்லது தெளிவான சூப் குடிக்கலாம். தேநீர் மற்றும் காபியைத் தவிருங்கள். மிகவும் சோர்வாக இருந்தால், தலை சுற்றினால், அல்லது தண்ணீர் குடிக்க முடியாவிட்டால், உடனே திரும்பி வாருங்கள்.",
+    "reviewed": false
+  },
+  {
+    "id": "tmpl_when_to_return",
+    "title": "When to Return to Hospital",
+    "english": "Come back to the hospital if: your symptoms get worse, you develop a high fever, you have difficulty breathing, you feel very weak or dizzy, or the medicines are not helping after 3 days. Do not wait if you feel something is seriously wrong.",
+    "tamil": "இந்த நிலைகளில் உடனே மருத்துவமனைக்கு திரும்பி வாருங்கள்: அறிகுறிகள் மோசமானால், அதிக காய்ச்சல் வந்தால், மூச்சு விடுவது கடினமாக இருந்தால், மிகவும் சோர்வாக அல்லது தலை சுற்றினால், அல்லது 3 நாட்களுக்குப் பிறகும் மருந்துகள் உதவவில்லை என்றால். ஏதாவது பெரிய பிரச்சனை என்று தோன்றினால் காத்திருக்காதீர்கள்.",
+    "reviewed": false
+  },
+  {
+    "id": "tmpl_pain_management",
+    "title": "Pain Management",
+    "english": "Take the pain medicine as prescribed by the doctor. Do not take more than the recommended dose. Apply a warm compress to the painful area if advised. Rest the affected area. If the pain gets much worse, or you notice swelling, redness, or fever, come back immediately.",
+    "tamil": "மருத்துவர் சொன்னபடி வலி மருந்தை எடுத்துக்கொள்ளுங்கள். பரிந்துரைக்கப்பட்ட அளவை விட அதிகமாக எடுக்காதீர்கள். மருத்துவர் அறிவுறுத்தினால் வலி உள்ள இடத்தில் வெந்நீர் ஒத்தடம் கொடுங்கள். பாதிக்கப்பட்ட பகுதிக்கு ஓய்வு கொடுங்கள். வலி மிகவும் அதிகரித்தால், அல்லது வீக்கம், சிவப்பு நிறம், அல்லது காய்ச்சல் இருந்தால், உடனே திரும்பி வாருங்கள்.",
+    "reviewed": false
+  }
+]

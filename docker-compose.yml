@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
+    environment:
+      - PORT=${PORT:-3000}
+      - PUBLIC_BASE_URL=${PUBLIC_BASE_URL:-http://localhost:3000}
+      - WISPR_API_KEY=${WISPR_API_KEY:-}
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - GEMINI_MODEL=${GEMINI_MODEL:-}
+      - GOOGLE_TTS_API_KEY=${GOOGLE_TTS_API_KEY:-}
+      - GOOGLE_TTS_VOICE=${GOOGLE_TTS_VOICE:-}
+      - TRANSLATION_PROVIDER=${TRANSLATION_PROVIDER:-bhashini}
+      - BHASHINI_USER_ID=${BHASHINI_USER_ID:-}
+      - BHASHINI_ULCA_API_KEY=${BHASHINI_ULCA_API_KEY:-}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "bg_severity_overall",
+    "stage": "background",
+    "tamil": "1 முதல் 10 வரை, ஒட்டுமொத்தமாக உங்கள் நிலை எவ்வளவு மோசமாக இருக்கிறது?",
+    "english": "On a scale of 1 to 10, overall how bad is your condition?",
+    "inputType": "number",
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "bg_duration_overall",
+    "stage": "background",
+    "tamil": "இந்த பிரச்சனை மொத்தத்தில் எவ்வளவு நாட்களாக இருக்கிறது?",
+    "english": "How many days have you had this problem overall?",
+    "inputType": "voice",
+    "required": false,
+    "reviewed": false
+  }
+]

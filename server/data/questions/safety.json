@@ -1,0 +1,48 @@
+[
+  {
+    "id": "safety_allergies",
+    "stage": "safety",
+    "tamil": "உங்களுக்கு ஏதாவது ஒவ்வாமை (allergy) இருக்கிறதா?",
+    "english": "Do you have any allergies?",
+    "inputType": "voice",
+    "required": false,
+    "canDecline": true,
+    "reviewed": false
+  },
+  {
+    "id": "safety_medicines",
+    "stage": "safety",
+    "tamil": "தற்போது ஏதாவது மருந்து எடுத்துக்கொள்கிறீர்களா?",
+    "english": "Are you currently taking any medicines?",
+    "inputType": "voice",
+    "required": false,
+    "canDecline": true,
+    "reviewed": false
+  },
+  {
+    "id": "safety_conditions",
+    "stage": "safety",
+    "tamil": "முன்பு ஏதாவது நோய் இருந்ததா? (BP, sugar, ஆஸ்துமா போன்றவை)",
+    "english": "Do you have any existing medical conditions? (BP, diabetes, asthma etc.)",
+    "inputType": "voice",
+    "required": false,
+    "canDecline": true,
+    "reviewed": false
+  },
+  {
+    "id": "safety_pregnancy",
+    "stage": "safety",
+    "tamil": "நீங்கள் கர்ப்பமாக இருக்கிறீர்களா?",
+    "english": "Are you pregnant?",
+    "inputType": "yesno",
+    "options": [
+      { "tamil": "ஆமா", "english": "Yes", "value": "yes" },
+      { "tamil": "இல்ல", "english": "No", "value": "no" },
+      { "tamil": "தெரியாது", "english": "Not sure", "value": "unsure" }
+    ],
+    "condition": { "patientSex": "female", "patientAgeBand": "adult" },
+    "required": false,
+    "canDecline": true,
+    "reviewed": false
+  }
+]

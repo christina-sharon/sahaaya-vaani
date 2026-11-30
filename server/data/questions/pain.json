@@ -1,0 +1,69 @@
+[
+  {
+    "id": "pain_location",
+    "stage": "pain",
+    "tamil": "வலி எங்கே இருக்கிறது?",
+    "english": "Where is the pain?",
+    "inputType": "voice",
+    "condition": { "symptom": ["chest_pain", "abdominal_pain", "headache"] },
+    "required": true,
+    "reviewed": false
+  },
+  {
+    "id": "pain_onset",
+    "stage": "pain",
+    "tamil": "வலி எப்போது ஆரம்பித்தது?",
+    "english": "When did the pain start?",
+    "inputType": "voice",
+    "condition": { "symptom": ["chest_pain", "abdominal_pain", "headache"] },
+    "required": true,
+    "reviewed": false
+  },
+  {
+    "id": "pain_severity",
+    "stage": "pain",
+    "tamil": "1 முதல் 10 வரை வலி எவ்வளவு கடுமையாக இருக்கிறது? 1 என்றால் லேசானது, 10 என்றால் தாங்க முடியாத வலி.",
+    "english": "On a scale of 1 to 10, how severe is the pain? 1 is mild, 10 is unbearable.",
+    "inputType": "number",
+    "condition": { "symptom": ["chest_pain", "abdominal_pain", "headache"] },
+    "required": true,
+    "reviewed": false
+  },
+  {
+    "id": "pain_quality",
+    "stage": "pain",
+    "tamil": "வலி எப்படி இருக்கிறது?",
+    "english": "What does the pain feel like?",
+    "inputType": "choice",
+    "options": [
+      { "tamil": "கூர்மையான வலி", "english": "Sharp", "value": "sharp" },
+      { "tamil": "மந்தமான வலி", "english": "Dull/aching", "value": "dull" },
+      { "tamil": "எரிச்சல்", "english": "Burning", "value": "burning" },
+      { "tamil": "அழுத்தம்", "english": "Pressure", "value": "pressure" },
+      { "tamil": "குத்தல்", "english": "Stabbing", "value": "stabbing" }
+    ],
+    "condition": { "symptom": ["chest_pain", "abdominal_pain"] },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "pain_radiation",
+    "stage": "pain",
+    "tamil": "வலி வேறு எங்காவது பரவுகிறதா?",
+    "english": "Does the pain spread to any other area?",
+    "inputType": "voice",
+    "condition": { "symptom": ["chest_pain", "abdominal_pain"] },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "pain_trigger",
+    "stage": "pain",
+    "tamil": "எப்போது வலி அதிகமாக இருக்கிறது? சாப்பிடும்போதா, நடக்கும்போதா, அல்லது ஓய்வில் இருக்கும்போதா?",
+    "english": "When is the pain worse? While eating, walking, or at rest?",
+    "inputType": "voice",
+    "condition": { "symptom": ["chest_pain", "abdominal_pain"] },
+    "required": false,
+    "reviewed": false
+  }
+]

@@ -1,0 +1,88 @@
+{
+  "numbers": {
+    "ஒண்ணு": 1, "ஒன்று": 1, "ரெண்டு": 2, "இரண்டு": 2, "மூணு": 3, "மூன்று": 3,
+    "நாலு": 4, "நான்கு": 4, "அஞ்சு": 5, "ஐந்து": 5, "ஆறு": 6, "ஏழு": 7, "எட்டு": 8,
+    "ஒன்பது": 9, "பத்து": 10, "1": 1, "2": 2, "3": 3, "4": 4, "5": 5,
+    "6": 6, "7": 7, "8": 8, "9": 9, "10": 10
+  },
+  "durationUnits": {
+    "நாள்": "days", "நாளா": "days", "நாட்களாக": "days", "நாளாக": "days",
+    "வாரம்": "weeks", "வாரமா": "weeks", "வாரமாக": "weeks",
+    "மாசம்": "months", "மாசமா": "months", "மாதம்": "months", "மாதமாக": "months"
+  },
+  "yesNo": {
+    "ஆமா": "yes", "ஆம்": "yes", "ஆமாம்": "yes",
+    "இல்ல": "no", "இல்லை": "no"
+  },
+  "onset": {
+    "திடீர்": "sudden", "திடீரா": "sudden", "திடீரென": "sudden",
+    "மெதுவா": "gradual", "மெதுவாக": "gradual", "கொஞ்சம் கொஞ்சமா": "gradual",
+    "நேத்து": "yesterday", "நேற்று": "yesterday",
+    "இன்னைக்கு": "today", "இன்று": "today",
+    "காலையில": "morning", "காலையிலே": "morning", "காலை": "morning",
+    "இரவு": "night", "இரவில": "night", "சாயங்காலம்": "evening"
+  },
+  "symptoms": {
+    "காய்ச்சல்": { "english": "fever", "literal": "fever" },
+    "இருமல்": { "english": "cough", "literal": "cough" },
+    "தலைவலி": { "english": "headache", "literal": "head-pain" },
+    "நெஞ்சு வலி": { "english": "chest pain", "literal": "chest pain" },
+    "நெஞ்சுவலி": { "english": "chest pain", "literal": "chest-pain" },
+    "வயிற்று வலி": { "english": "abdominal pain", "literal": "stomach pain" },
+    "வயித்து வலி": { "english": "abdominal pain", "literal": "stomach pain" },
+    "மூச்சு திணறல்": { "english": "breathlessness", "literal": "breath-difficulty" },
+    "மூச்சுத்திணறல்": { "english": "breathlessness", "literal": "breath-difficulty" },
+    "சளி": { "english": "cold/phlegm", "literal": "mucus" },
+    "தொண்டை வலி": { "english": "sore throat", "literal": "throat pain" },
+    "வாந்தி": { "english": "vomiting", "literal": "vomiting" },
+    "குமட்டல்": { "english": "nausea", "literal": "nausea" },
+    "வயிற்றுப்போக்கு": { "english": "diarrhea", "literal": "stomach-flow" },
+    "பேதி": { "english": "diarrhea", "literal": "loose-motion" },
+    "மலச்சிக்கல்": { "english": "constipation", "literal": "stool-problem" },
+    "தலைச்சுற்றல்": { "english": "dizziness", "literal": "head-spinning" },
+    "உடம்பு வலி": { "english": "body pain", "literal": "body pain" },
+    "உடல் வலி": { "english": "body pain", "literal": "body pain" },
+    "கண் வலி": { "english": "eye pain", "literal": "eye pain" },
+    "காது வலி": { "english": "ear pain", "literal": "ear pain" },
+    "பல் வலி": { "english": "toothache", "literal": "tooth pain" },
+    "முதுகு வலி": { "english": "back pain", "literal": "back pain" },
+    "மூட்டு வலி": { "english": "joint pain", "literal": "joint pain" },
+    "சோர்வு": { "english": "fatigue", "literal": "tiredness" },
+    "தூக்கமின்மை": { "english": "insomnia", "literal": "sleeplessness" },
+    "பசியின்மை": { "english": "loss of appetite", "literal": "no-appetite" },
+    "தோல் அரிப்பு": { "english": "skin itching", "literal": "skin itching" },
+    "வீக்கம்": { "english": "swelling", "literal": "swelling" },
+    "ரத்தம்": { "english": "blood", "literal": "blood" },
+    "இரத்தம்": { "english": "blood", "literal": "blood" }
+  },
+  "loanWords": {
+    "BP": { "english": "blood pressure", "literal": "BP (blood pressure)" },
+    "sugar": { "english": "diabetes/blood sugar", "literal": "sugar (diabetes)" },
+    "gas": { "english": "gastric problem", "literal": "gas (gastric)", "ambiguous": true, "meanings": ["gastric/acidity", "flatulence"] },
+    "tablet": { "english": "tablet/medicine", "literal": "tablet" },
+    "injection": { "english": "injection", "literal": "injection" },
+    "scanning": { "english": "scan/ultrasound", "literal": "scanning" },
+    "operation": { "english": "surgery", "literal": "operation" },
+    "fever": { "english": "fever", "literal": "fever" },
+    "cold": { "english": "cold", "literal": "cold" },
+    "headache": { "english": "headache", "literal": "headache" },
+    "pain": { "english": "pain", "literal": "pain" }
+  },
+  "severity": {
+    "கொஞ்சம்": { "value": 3, "english": "mild" },
+    "லேசா": { "value": 2, "english": "slight" },
+    "நடுத்தரம்": { "value": 5, "english": "moderate" },
+    "ரொம்ப": { "value": 7, "english": "severe" },
+    "அதிகமா": { "value": 8, "english": "very much" },
+    "தாங்க முடியல": { "value": 9, "english": "unbearable" },
+    "தாங்கமுடியல": { "value": 9, "english": "unbearable" }
+  },
+  "existenceVerbs": {
+    "இருக்கு": "is-there (colloquial)",
+    "இருக்கிறது": "is-there (formal)",
+    "வருது": "is-coming (colloquial)",
+    "வருகிறது": "is-coming (formal)",
+    "ஆரம்பிச்சது": "started (colloquial)",
+    "ஆரம்பித்தது": "started (formal)"
+  }
+}

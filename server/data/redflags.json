@@ -1,0 +1,50 @@
+[
+  {
+    "id": "rf_chest_pain",
+    "tamil": "நெஞ்சு வலி",
+    "transliteration": "nenju vali",
+    "english": "chest pain",
+    "keywords": ["நெஞ்சு வலி", "நெஞ்சுவலி", "chest pain", "நெஞ்சு", "chest"],
+    "severity": "critical"
+  },
+  {
+    "id": "rf_breathlessness",
+    "tamil": "மூச்சு திணறல்",
+    "transliteration": "moochu thinaral",
+    "english": "breathlessness / difficulty breathing",
+    "keywords": ["மூச்சு திணறல்", "மூச்சுத்திணறல்", "மூச்சு விடமுடியல", "breathless", "மூச்சு"],
+    "severity": "critical"
+  },
+  {
+    "id": "rf_blood_sputum",
+    "tamil": "சளியில் ரத்தம்",
+    "transliteration": "saliyil ratham",
+    "english": "blood in sputum",
+    "keywords": ["ரத்தம்", "இரத்தம்", "blood", "சளியில் ரத்தம்", "இருமல் ரத்தம்"],
+    "severity": "critical"
+  },
+  {
+    "id": "rf_fainting",
+    "tamil": "மயக்கம்",
+    "transliteration": "mayakkam",
+    "english": "fainting / loss of consciousness",
+    "keywords": ["மயக்கம்", "மயங்கி", "fainting", "unconscious", "சுயநினைவு இல்லை"],
+    "severity": "critical"
+  },
+  {
+    "id": "rf_heavy_bleeding",
+    "tamil": "அதிக ரத்தப்போக்கு",
+    "transliteration": "athiga rathappokku",
+    "english": "heavy bleeding",
+    "keywords": ["ரத்தப்போக்கு", "அதிக ரத்தம்", "heavy bleeding", "bleeding"],
+    "severity": "critical"
+  },
+  {
+    "id": "rf_severe_sudden_pain",
+    "tamil": "திடீர் கடுமையான வலி",
+    "transliteration": "thideer kadumaiyana vali",
+    "english": "severe sudden pain",
+    "keywords": ["திடீர்", "கடுமையான வலி", "தாங்க முடியல", "sudden severe"],
+    "severity": "critical"
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "cough_duration",
+    "stage": "cough",
+    "tamil": "எத்தனை நாட்களாக இருமல் இருக்கிறது?",
+    "english": "How many days have you had the cough?",
+    "inputType": "voice",
+    "condition": { "symptom": "cough" },
+    "required": true,
+    "followUps": ["cough_type", "cough_phlegm_color"],
+    "reviewed": false
+  },
+  {
+    "id": "cough_type",
+    "stage": "cough",
+    "tamil": "உலர்ந்த இருமலா அல்லது சளி இருக்கிறதா?",
+    "english": "Is it a dry cough or do you have phlegm?",
+    "inputType": "choice",
+    "options": [
+      { "tamil": "உலர்ந்த இருமல்", "english": "Dry cough", "value": "dry" },
+      { "tamil": "சளி இருக்கு", "english": "With phlegm", "value": "phlegm" }
+    ],
+    "condition": { "symptom": "cough" },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "cough_phlegm_color",
+    "stage": "cough",
+    "tamil": "சளி என்ன நிறத்தில் இருக்கிறது?",
+    "english": "What color is the phlegm?",
+    "inputType": "choice",
+    "options": [
+      { "tamil": "வெள்ளை", "english": "White", "value": "white" },
+      { "tamil": "மஞ்சள்", "english": "Yellow", "value": "yellow" },
+      { "tamil": "பச்சை", "english": "Green", "value": "green" },
+      { "tamil": "ரத்தம் கலந்த", "english": "Blood-tinged", "value": "blood" }
+    ],
+    "condition": { "symptom": "cough", "answered": { "cough_type": "phlegm" } },
+    "required": false,
+    "flags": ["rf_blood_sputum"],
+    "reviewed": false
+  },
+  {
+    "id": "cough_chest_pain",
+    "stage": "cough",
+    "tamil": "இருமும்போது நெஞ்சு வலி இருக்கிறதா?",
+    "english": "Do you have chest pain when coughing?",
+    "inputType": "yesno",
+    "options": [
+      { "tamil": "ஆமா", "english": "Yes", "value": "yes" },
+      { "tamil": "இல்ல", "english": "No", "value": "no" }
+    ],
+    "condition": { "symptom": "cough" },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "cough_breathing",
+    "stage": "cough",
+    "tamil": "மூச்சு விடுவது கடினமாக இருக்கிறதா?",
+    "english": "Do you have difficulty breathing?",
+    "inputType": "yesno",
+    "options": [
+      { "tamil": "ஆமா", "english": "Yes", "value": "yes" },
+      { "tamil": "இல்ல", "english": "No", "value": "no" }
+    ],
+    "condition": { "symptom": "cough" },
+    "required": false,
+    "flags": ["rf_breathlessness"],
+    "reviewed": false
+  }
+]

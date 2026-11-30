@@ -1,0 +1,79 @@
+[
+  {
+    "phrase": "மூணு நாளா",
+    "literal": "three days-since",
+    "meaning": "for three days",
+    "formal": "மூன்று நாட்களாக",
+    "reviewed": false
+  },
+  {
+    "phrase": "ரெண்டு வாரமா",
+    "literal": "two weeks-since",
+    "meaning": "for two weeks",
+    "formal": "இரண்டு வாரமாக",
+    "reviewed": false
+  },
+  {
+    "phrase": "ரொம்ப நாளா",
+    "literal": "very-much days-since",
+    "meaning": "for a long time",
+    "formal": "நீண்ட நாட்களாக",
+    "reviewed": false
+  },
+  {
+    "phrase": "இருக்கு",
+    "literal": "is-there (colloquial)",
+    "meaning": "exists / I have",
+    "formal": "இருக்கிறது",
+    "reviewed": false
+  },
+  {
+    "phrase": "வருது",
+    "literal": "is-coming (colloquial)",
+    "meaning": "is coming / happening",
+    "formal": "வருகிறது",
+    "reviewed": false
+  },
+  {
+    "phrase": "தாங்க முடியல",
+    "literal": "bear able-not (colloquial)",
+    "meaning": "cannot bear / unbearable",
+    "formal": "தாங்க முடியவில்லை",
+    "reviewed": false
+  },
+  {
+    "phrase": "அடிக்கடி",
+    "literal": "often-often",
+    "meaning": "frequently",
+    "formal": "அடிக்கடி",
+    "reviewed": false
+  },
+  {
+    "phrase": "திடீரா",
+    "literal": "suddenly (colloquial)",
+    "meaning": "suddenly",
+    "formal": "திடீரென",
+    "reviewed": false
+  },
+  {
+    "phrase": "கொஞ்சம் கொஞ்சமா",
+    "literal": "little little-ly",
+    "meaning": "gradually / little by little",
+    "formal": "சிறிது சிறிதாக",
+    "reviewed": false
+  },
+  {
+    "phrase": "வயித்து",
+    "literal": "stomach (colloquial)",
+    "meaning": "stomach/abdomen",
+    "formal": "வயிற்று",
+    "reviewed": false
+  },
+  {
+    "phrase": "தலை கிறுகிறுன்னு",
+    "literal": "head spinning-ly",
+    "meaning": "feeling dizzy",
+    "formal": "தலை சுற்றுகிறது",
+    "reviewed": false
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "name": "sahaaya-vaani-server",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "zod": "^3.23.0"
+  }
+}

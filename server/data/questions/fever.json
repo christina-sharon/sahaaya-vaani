@@ -1,0 +1,79 @@
+[
+  {
+    "id": "fever_duration",
+    "stage": "fever",
+    "tamil": "எத்தனை நாட்களாக காய்ச்சல் இருக்கிறது?",
+    "english": "How many days have you had the fever?",
+    "inputType": "voice",
+    "condition": { "symptom": "fever" },
+    "required": true,
+    "followUps": ["fever_onset", "fever_temperature"],
+    "reviewed": false
+  },
+  {
+    "id": "fever_onset",
+    "stage": "fever",
+    "tamil": "காய்ச்சல் திடீரென வந்ததா அல்லது மெதுவாக வந்ததா?",
+    "english": "Did the fever come suddenly or gradually?",
+    "inputType": "choice",
+    "options": [
+      { "tamil": "திடீரென", "english": "Suddenly", "value": "sudden" },
+      { "tamil": "மெதுவாக", "english": "Gradually", "value": "gradual" }
+    ],
+    "condition": { "symptom": "fever" },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "fever_temperature",
+    "stage": "fever",
+    "tamil": "உடம்பு சூட்டை அளந்தீர்களா? எவ்வளவு இருந்தது?",
+    "english": "Did you measure your temperature? How much was it?",
+    "inputType": "voice",
+    "condition": { "symptom": "fever" },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "fever_chills",
+    "stage": "fever",
+    "tamil": "குளிர் நடுக்கம் இருக்கிறதா?",
+    "english": "Do you have chills?",
+    "inputType": "yesno",
+    "options": [
+      { "tamil": "ஆமா", "english": "Yes", "value": "yes" },
+      { "tamil": "இல்ல", "english": "No", "value": "no" }
+    ],
+    "condition": { "symptom": "fever" },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "fever_body_pain",
+    "stage": "fever",
+    "tamil": "உடம்பு வலி இருக்கிறதா?",
+    "english": "Do you have body pain?",
+    "inputType": "yesno",
+    "options": [
+      { "tamil": "ஆமா", "english": "Yes", "value": "yes" },
+      { "tamil": "இல்ல", "english": "No", "value": "no" }
+    ],
+    "condition": { "symptom": "fever" },
+    "required": false,
+    "reviewed": false
+  },
+  {
+    "id": "fever_headache",
+    "stage": "fever",
+    "tamil": "தலைவலி இருக்கிறதா?",
+    "english": "Do you have a headache?",
+    "inputType": "yesno",
+    "options": [
+      { "tamil": "ஆமா", "english": "Yes", "value": "yes" },
+      { "tamil": "இல்ல", "english": "No", "value": "no" }
+    ],
+    "condition": { "symptom": "fever" },
+    "required": false,
+    "reviewed": false
+  }
+]

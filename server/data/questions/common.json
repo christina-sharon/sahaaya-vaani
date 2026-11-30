@@ -1,0 +1,42 @@
+[
+  {
+    "id": "consent",
+    "stage": "consent",
+    "tamil": "வணக்கம்! இது 'ஸஹாய வாணி'. நான் உங்கள் அறிகுறிகளை மருத்துவருக்கு தமிழில் தெரிவிக்க உதவுவேன். உங்கள் பேச்சும் உரையும் மொழிபெயர்ப்புக்கு வெளி சேவைகளால் செயலாக்கப்படும். தொடர ஒப்புக்கொள்கிறீர்களா?",
+    "english": "Hello! This is 'Sahaaya Vaani'. I will help communicate your symptoms to the doctor in Tamil. Your speech and text may be processed by external speech and AI services to produce transcripts and translations. Do you agree to continue?",
+    "inputType": "yesno",
+    "options": [
+      { "tamil": "ஆமா, சரி", "english": "Yes, OK", "value": "yes" },
+      { "tamil": "வேண்டாம்", "english": "No", "value": "no" }
+    ],
+    "required": true,
+    "reviewed": false
+  },
+  {
+    "id": "chief_complaint",
+    "stage": "opening",
+    "tamil": "வணக்கம். இன்று உங்களுக்கு என்ன பிரச்சனை இருக்கிறது? உங்கள் சொந்த வார்த்தைகளில் சொல்லுங்கள்.",
+    "english": "Hello. What problem do you have today? Tell me in your own words.",
+    "inputType": "voice",
+    "required": true,
+    "reviewed": false
+  },
+  {
+    "id": "symptom_selection",
+    "stage": "symptoms",
+    "tamil": "கீழே உள்ளவற்றில் உங்களுக்கு எவை இருக்கிறது? (ஒன்று அல்லது அதற்கு மேல் தேர்ந்தெடுக்கவும்)",
+    "english": "Which of the following do you have? (Select one or more)",
+    "inputType": "choice",
+    "options": [
+      { "tamil": "காய்ச்சல்", "english": "Fever", "value": "fever" },
+      { "tamil": "இருமல்", "english": "Cough", "value": "cough" },
+      { "tamil": "நெஞ்சு வலி", "english": "Chest pain", "value": "chest_pain" },
+      { "tamil": "வயிற்று வலி", "english": "Abdominal pain", "value": "abdominal_pain" },
+      { "tamil": "தலைவலி", "english": "Headache", "value": "headache" },
+      { "tamil": "மூச்சு திணறல்", "english": "Breathlessness", "value": "breathlessness" },
+      { "tamil": "வேறு", "english": "Other", "value": "other" }
+    ],
+    "required": true,
+    "reviewed": false
+  }
+]
